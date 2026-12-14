@@ -1,8 +1,6 @@
 # Selected Papers
 
-1. <u>***Paper 1:***</u> Application of machine learning techniques for churn prediction in the telecom business
-
-[doi](https://doi.org/10.1016/j.rineng.2024.103165)
+1. [<u>***Paper 1:***</u>](https://doi.org/10.1016/j.rineng.2024.103165) Application of machine learning techniques for churn prediction in the telecom business
 
 2. Paper 2: Enhancing customer retention with machine learning: A comparative analysis of ensemble models for accurate churn prediction
 
