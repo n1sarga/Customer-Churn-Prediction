@@ -1,0 +1,7 @@
+split,Exited,class,count
+train_before_SMOTE,0,Non-churner,6370
+train_before_SMOTE,1,Churner,1630
+train_after_SMOTE,0,Non-churner,6370
+train_after_SMOTE,1,Churner,6370
+test_unchanged,0,Non-churner,1593
+test_unchanged,1,Churner,407
