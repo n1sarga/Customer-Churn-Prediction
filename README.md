@@ -50,7 +50,7 @@ Select that Python environment as the VS Code notebook kernel and run the notebo
 ## Notebook steps and results
 
 1. **Dataset inspection (`01_dataset_inspection.ipynb`):** The dataset has 10,000 rows, 14 columns, 2,037 churners (20.37%), 7,963 non-churners (79.63%), no missing values, and no duplicate rows.
-2. **Exploratory data analysis (`02_exploratory_data_analysis.ipynb`):** EDA produced churn-rate summaries and a numerical correlation matrix, with figures saved for geography, gender, age, and other customer characteristics.
+2. **Exploratory data analysis (`02_exploratory_data_analysis.ipynb`):** Churn was most correlated with Age (0.285) and IsActiveMember (-0.156), while churn rates were highest in Germany (32.44%), among ages 46–55 (50.57%), and among female customers (25.07%).
 3. **IQR outlier analysis (`03_outlier_detection_IQR.ipynb`):** The descriptive IQR filter identified 15 CreditScore, 359 Age, and 60 NumOfProducts outliers and removed 432 records (4.32%) from a separate cleaned dataset.
 4. **Data preprocessing (`04_data_preprocessing.ipynb`):** The stratified 80:20 split produced 8,000 training rows and 2,000 untouched test rows, while training-only SMOTE increased the training set from 8,000 to 12,740 balanced rows.
 5. **Individual classifiers (`05_individual_classifiers.ipynb`):** Random Forest was the best individual classifier by weighted F1 at 0.842 and achieved 0.858 accuracy, while SVC achieved the highest individual accuracy at 0.863.
