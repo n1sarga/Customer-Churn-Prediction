@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,precision_weighted,recall_weighted,f1_weighted,churn_precision,churn_recall,churn_f1,train_rows,test_rows,parameters
+KNN,0.835,0.7608100777529986,0.6668502092230906,0.6938542634968523,0.8183193900307395,0.835,0.8171229258626351,0.6638297872340425,0.3832923832923833,0.48598130841121495,8000,2000,"{""algorithm"": ""auto"", ""leaf_size"": 30, ""metric"": ""minkowski"", ""metric_params"": null, ""n_jobs"": null, ""n_neighbors"": 5, ""p"": 2, ""weights"": ""uniform""}"

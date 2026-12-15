@@ -1,0 +1,7 @@
+measure,value
+rows,10000
+columns,14
+missing_cells,0
+duplicate_rows,0
+churners,2037
+non_churners,7963

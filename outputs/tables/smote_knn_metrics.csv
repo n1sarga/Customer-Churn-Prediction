@@ -1,0 +1,2 @@
+model,accuracy,precision_macro,recall_macro,f1_macro,precision_weighted,recall_weighted,f1_weighted,churn_precision,churn_recall,churn_f1,train_rows,test_rows,parameters
+SMOTE - KNN,0.7375,0.6545567616463138,0.7108271599797024,0.6644843235892125,0.7992195273631839,0.7375,0.7572995349752725,0.4106060606060606,0.6658476658476659,0.5079662605435802,12740,2000,"{""algorithm"": ""auto"", ""leaf_size"": 30, ""metric"": ""minkowski"", ""metric_params"": null, ""n_jobs"": null, ""n_neighbors"": 5, ""p"": 2, ""weights"": ""uniform""}"
