@@ -1,0 +1,4 @@
+feature,q1,q3,iqr,lower_boundary,upper_boundary,outlier_count
+CreditScore,584.0,718.0,134.0,383.0,919.0,15
+Age,32.0,44.0,12.0,14.0,62.0,359
+NumOfProducts,1.0,2.0,1.0,-0.5,3.5,60

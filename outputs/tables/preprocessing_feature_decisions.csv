@@ -1,0 +1,7 @@
+column,decision,reason
+RowNumber,exclude,Row identifier; not a customer behavior feature.
+CustomerId,exclude,Customer identifier; not a customer behavior feature.
+Surname,exclude,"High-cardinality name field (2,932 unique values); avoid an expansive name encoding."
+Geography,one-hot encode,Low-cardinality categorical predictor.
+Gender,one-hot encode,Low-cardinality categorical predictor.
+Exited,target,Binary churn outcome; excluded from X.

@@ -1,0 +1,3 @@
+split,rows,features
+train_before_SMOTE,8000,13
+test_before_SMOTE,2000,13

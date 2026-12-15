@@ -1,0 +1,15 @@
+column,dtype,non_null_count,unique_values
+RowNumber,int64,10000,10000
+CustomerId,int64,10000,10000
+Surname,object,10000,2932
+CreditScore,int64,10000,460
+Geography,object,10000,3
+Gender,object,10000,2
+Age,int64,10000,70
+Tenure,int64,10000,11
+Balance,float64,10000,6382
+NumOfProducts,int64,10000,4
+HasCrCard,int64,10000,2
+IsActiveMember,int64,10000,2
+EstimatedSalary,float64,10000,9999
+Exited,int64,10000,2
