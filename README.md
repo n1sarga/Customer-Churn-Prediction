@@ -1,3 +1,4 @@
+# Bank Customer Churn Prediction
 
 This repository contains a reproducible experiment based on Bhuria et al. (2025), “Ensemble-based customer churn prediction in banking: a voting classifier approach for improved client retention using demographic and behavioral data,” *Discover Sustainability*, 6:28. [DOI](https://doi.org/10.1007/s43621-025-00807-8).
 
