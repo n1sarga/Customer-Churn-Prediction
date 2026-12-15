@@ -1,0 +1,28 @@
+{
+  "mlp": {
+    "hidden_layer_sizes": [
+      64,
+      32
+    ],
+    "activation": "relu",
+    "solver": "adam",
+    "alpha": 0.001,
+    "batch_size": 64,
+    "learning_rate": "adaptive",
+    "max_iter": 500,
+    "early_stopping": true,
+    "validation_fraction": 0.1,
+    "random_state": 42
+  },
+  "shap": {
+    "model": "RandomForestClassifier",
+    "n_estimators": 300,
+    "random_state": 42,
+    "test_set_only": true
+  },
+  "lime": {
+    "model": "MLP with SMOTE",
+    "num_features": 10,
+    "random_state": 42
+  }
+}

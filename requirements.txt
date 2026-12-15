@@ -7,3 +7,5 @@ imbalanced-learn>=0.12
 xgboost>=2.0
 jupyter>=1.0
 ipykernel>=6.29
+shap>=0.45
+lime>=0.2.0.1
